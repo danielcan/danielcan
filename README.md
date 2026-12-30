@@ -1,86 +1,103 @@
-### Hi there 👋
+<h1 align="center">Hola, soy Daniel Canales 👋</h1>
+
+<h3 align="center">Desarrollador Full-Stack · Integración de sistemas · ERP e infraestructura TI</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Ubicación-Honduras-0A66C2?style=for-the-badge" alt="Ubicación: Honduras" />
+  <img src="https://img.shields.io/badge/Disponible-Remoto-2EA44F?style=for-the-badge" alt="Disponible para trabajo remoto" />
+  <img src="https://img.shields.io/badge/Estado-Abierto_a_oportunidades-F59E0B?style=for-the-badge" alt="Abierto a oportunidades" />
+</p>
 
 <!--
-**danielcan/danielcan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+CONTACTO: reemplaza los datos en MAYÚSCULAS y borra esta línea, la de apertura y la de cierre del comentario.
+<p align="center">
+  <a href="https://www.linkedin.com/in/TU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:TU_CORREO"><img src="https://img.shields.io/badge/Correo-Escríbeme-D14836?style=flat-square" alt="Correo" /></a>
+</p>
 -->
 
+## Sobre mí
 
-### Mi nombre es Daniel Canales 👋
-#### Desarrollador web junior full-stack 💻 actualmente en **búsqueda activa** de empleo♨️
+Soy ingeniero en Informática con más de 6 años en TI. Desarrollo aplicaciones web y móviles, y las conecto con lo que la empresa ya usa: ERP, bases de datos, servidores y dispositivos físicos.
 
+He trabajado en soporte, administración de sistemas, consultoría SAP Business One, desarrollo y QA. Por eso puedo acompañar un proyecto completo, desde entender el proceso del negocio hasta dejar el sistema en producción y capacitar a quienes lo usan.
 
+- 🎯 **Busco:** puestos de desarrollo, integración de sistemas o liderazgo de TI, remotos o en Honduras
+- 🎓 **Formación:** Ingeniería en Informática (Ceutec-Unitec) y maestría en Dirección Empresarial en curso (Unitec)
+- 💬 **Pregúntame sobre:** SQL Server, Django, Angular, SAP B1, Odoo e integración IoT
 
+## Proyectos destacados
 
-#### Actualmente me dedico a:
+> La mayoría de estos proyectos son privados o de clientes, por lo que su código no está publicado aquí.
 
+### 🛡️ Sistema para corredores de seguros
+Sistema para gestionar la operación de una correduría, con aplicación móvil en Flutter.
+- Implementado para **80 usuarios**
+- El ingreso de un registro bajó de **30 a 5 minutos** gracias a la automatización de procesos
 
-- Area de Soporte IT y desarrollo de aplicaciones para la integracion del flujo del negocio.  
-- Afianzar e investigar principios, patrones buenas prácticas y metodologías de desarrollo
+### 📡 Plataforma de monitoreo de seguridad e infraestructura
+Centraliza en una sola plataforma cámaras, control de acceso, paneles de incendio, UPS, climatización y medidores de energía.
+- Conectores en Python para **Modbus TCP, BACnet, SNMP, MQTT y API REST**
+- Migración de la base de datos de **SQLite a PostgreSQL**
+- Integración con **Odoo** para sincronizar proveedores
+- `Django` `Angular` `Ionic` `ThingsBoard` `PostgreSQL`
 
-___
+### 🛒 Cabal POS
+Sistema de punto de venta e inventario para ferreterías, farmacias, mercados y otros comercios.
 
+### 💼 Nómina para Honduras
+Sistema de planillas orientado a la legislación laboral y tributaria hondureña.
 
+## Experiencia
 
-#### Tengo conocimientos sobre:
+| Área | Qué he hecho |
+|---|---|
+| **Desarrollo full-stack** | Aplicaciones web y móviles, API, automatización de procesos |
+| **ERP** | Reportería en SAP B1 con SAP HANA y SQL Server, nómina con asientos contables, implementación de Odoo |
+| **IoT e integración** | Conexión de equipos industriales y de seguridad con plataformas de monitoreo |
+| **Infraestructura** | Servidores Linux, SAP HANA sobre SUSE, Azure y servicios de Microsoft |
+| **QA y capacitación** | Pruebas de aplicaciones y formación de usuarios |
+| **Gestión de TI** | Soporte, coordinación de proveedores y supervisión de practicantes |
 
+## Tecnologías
 
-##### Programming languages
+**Lenguajes**
 
+<img src="https://skillicons.dev/icons?i=js,ts,py,dart,html,css" alt="JavaScript, TypeScript, Python, Dart, HTML y CSS" />
 
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg" alt="javascript" width="65" height="65"/> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/typescript-2.svg" alt="typescript" width="65" height="65"/> </a>
-</p>
+**Frontend y móvil**
 
+<img src="https://skillicons.dev/icons?i=angular,react,flutter,bootstrap,pug" alt="Angular, React, Flutter, Bootstrap y Pug" />
 
-____
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge)
 
+**Backend**
 
-##### FrontEnd Development
+<img src="https://skillicons.dev/icons?i=nodejs,express,django" alt="Node.js, Express y Django" />
 
+**Bases de datos**
 
-<p align="left>
-<a href="https://angular.io" target="_blank"> <img src="https://commons.wikimedia.org/wiki/File:Angular_full_color_logo.svg" alt="angularjs" width="65" height="65"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://commons.wikimedia.org/wiki/File:Bootstrap_logo.svg" alt="bootstrap" width="65" height="65"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://devicons.github.io/devicon/devicon.git/icons/css3/css3-original-wordmark.svg" alt="css3" width="65" height="65"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://devicons.github.io/devicon/devicon.git/icons/html5/html5-original-wordmark.svg" alt="html5" width="65" height="65"/> </a> <a href="https://pugjs.org" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="65" height="65"/> </a>
-</p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase" alt="PostgreSQL, MySQL, MongoDB y Firebase" />
 
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![SAP HANA](https://img.shields.io/badge/SAP_HANA-0FAAFF?style=for-the-badge)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge)
 
-____
+**ERP, IoT y reportería**
 
+![SAP Business One](https://img.shields.io/badge/SAP_Business_One-0FAAFF?style=for-the-badge)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge)
+![ThingsBoard](https://img.shields.io/badge/ThingsBoard-305680?style=for-the-badge)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge)
+![Modbus](https://img.shields.io/badge/Modbus-444444?style=for-the-badge)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge)
 
-##### Backend Development
-<p align="left"> <a href="https://nodejs.org" target="_blank"> <img src="https://devicons.github.io/devicon/devicon.git/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="65" height="65"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://devicons.github.io/devicon/devicon.git/icons/express/express-original-wordmark.svg" alt="express" width="65" height="65"/> </a>
-</p>
+**Infraestructura y herramientas**
 
+<img src="https://skillicons.dev/icons?i=linux,azure,git,github,postman" alt="Linux, Azure, Git, GitHub y Postman" />
 
-_____
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
 
+---
 
-##### Database
-<p align="left"> 
-<a href="https://www.mongodb.com/" target="_blank"> <img src="https://devicons.github.io/devicon/devicon.git/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="65" height="65"/> </a>
-<a href="https://www.mysql.com/" target="_blank"> <img src="https://devicons.github.io/devicon/devicon.git/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="65" height="65"/> </a> 
-<a href="https://mariadb.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="65" height="65"/> </a>
- </p>
-
-
-_____
-
-
- ##### Others
- <p align="left"> 
- <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="65" height="65"/> </a>
-<a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="65" height="65"/> </a>
-<a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="65" height="65"/>  </a>
-  </p>
-
-
-
+<p align="center"><b>¿Tienes un proceso manual que debería ser automático? Conversemos.</b></p>
